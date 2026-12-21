@@ -1,99 +1,259 @@
-![Reactive Resume](https://i.imgur.com/FFc4nyZ.jpg)
+# Reactive Resume | Open-Source Reference
 
-![App Version](https://img.shields.io/github/package-json/version/AmruthPillai/Reactive-Resume?label=version)
-[![Docker Pulls](https://img.shields.io/docker/pulls/amruthpillai/reactive-resume)](https://hub.docker.com/repository/docker/amruthpillai/reactive-resume)
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/AmruthPillai)](https://github.com/sponsors/AmruthPillai)
-[![Crowdin](https://badges.crowdin.net/reactive-resume/localized.svg)](https://crowdin.com/project/reactive-resume)
-[![Discord](https://img.shields.io/discord/1173518977851473940?label=discord&link=https%3A%2F%2Fdiscord.gg%2FhzwkZbyvUW)](https://discord.gg/hzwkZbyvUW)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Version](https://img.shields.io/badge/Version-4.4.4-blue)
 
-# Reactive Resume
+## Overview
 
-A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume.
+Reactive Resume is an open-source, full-stack web application designed to simplify the creation, customization, management, and sharing of professional resumes.
 
-### [Go to App](https://rxresu.me/) | [Docs](https://docs.rxresu.me/)
+The platform provides an interactive resume editor, customizable templates, PDF generation, authentication, and self-hosting capabilities.
 
-## Description
+This repository is maintained as an open-source learning and technical reference to understand modern full-stack application development, software architecture, database integration, authentication, and deployment practices.
 
-Reactive Resume is a free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume. With zero user tracking or advertising, your privacy is a top priority. The platform is extremely user-friendly and can be self-hosted in less than 30 seconds if you wish to own your data completely.
+## Project Links
 
-It's available in multiple languages and comes packed with features such as real-time editing, dozens of templates, drag-and-drop customisation, and integration with OpenAI for enhancing your writing.
+- **Reference Repository:** [GitHub](https://github.com/shaikfayaz999/ReactiveResume-Open_Source_Reference)
+- **Original Repository:** [Reactive Resume](https://github.com/AmruthPillai/Reactive-Resume)
+- **Official Live Application:** [rxresu.me](https://rxresu.me/)
+- **Official Documentation:** [Documentation](https://docs.rxresu.me/)
 
-You can share a personalised link of your resume to potential employers, track its views or downloads, and customise your page layout by dragging-and-dropping sections. The platform also supports various font options and provides dozens of templates to choose from. And yes, there's even a dark mode for a more comfortable viewing experience.
+## Key Features
 
-Start creating your standout resume with Reactive Resume today!
+- Create and manage multiple professional resumes.
+- Real-time resume editing and preview.
+- Multiple customizable resume templates.
+- Drag-and-drop section arrangement.
+- Custom typography, colors, and page layouts.
+- PDF generation and export.
+- Public resume sharing through personalized links.
+- Email-based authentication.
+- Google and GitHub OAuth support.
+- Two-factor authentication support.
+- Multilingual interface.
+- Light and dark themes.
+- Optional AI-assisted resume writing using an OpenAI API key.
+- Self-hosting support using Docker.
 
-## Templates
+## Technology Stack
 
-| Azurill                                                      | Bronzor                                                     | Chikorita                                                   |
-| ------------------------------------------------------------ | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| <img src="https://i.imgur.com/jKgo04C.jpeg" width="200px" /> | <img src="https://i.imgur.com/DFNQZP2.jpg" width="200px" /> | <img src="https://i.imgur.com/Dwv8Y7f.jpg" width="200px" /> |
+| Component | Technology |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| UI Styling | Tailwind CSS, Radix UI |
+| Backend | NestJS, Node.js |
+| Database | PostgreSQL |
+| Object Relational Mapping | Prisma |
+| State Management | Zustand |
+| Data Fetching | TanStack Query |
+| Authentication | JWT, Passport.js, OAuth |
+| File Storage | MinIO |
+| PDF Generation | Puppeteer, Browserless Chromium |
+| Internationalization | LinguiJS, Crowdin |
+| Testing | Vitest, Jest |
+| Build System | Nx Monorepo |
+| Containerization | Docker, Docker Compose |
 
-| Ditto                                                       | Kakuna                                                      | Nosepass                                                    |
-| ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| <img src="https://i.imgur.com/6c5lASL.jpg" width="200px" /> | <img src="https://i.imgur.com/268ML3t.jpg" width="200px" /> | <img src="https://i.imgur.com/npRLsPS.jpg" width="200px" /> |
+## System Architecture
 
-| Onyx                                                        | Pikachu                                                     | Rhyhorn                                                     |
-| ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| <img src="https://i.imgur.com/cxplXOW.jpg" width="200px" /> | <img src="https://i.imgur.com/Y9f7qsh.jpg" width="200px" /> | <img src="https://i.imgur.com/h4kQxy2.jpg" width="200px" /> |
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[NestJS Backend]
+    C --> D[Prisma ORM]
+    D --> E[PostgreSQL Database]
+    C --> F[MinIO Object Storage]
+    C --> G[Browserless Chromium]
+    G --> H[PDF Generation]
+    C --> I[Authentication Services]
+```
 
-## Features
+The application follows a modular full-stack architecture where the frontend communicates with backend services responsible for authentication, persistence, file management, and resume generation.
 
-- **Free, forever** and open-source
-- No telemetry, user tracking or advertising
-- You can self-host the application in less than 30 seconds
-- **Available in multiple languages** ([help add/improve your language here](https://translate.rxresu.me/))
-- Use your email address (or a throw-away address, no problem) to create an account
-- You can also sign in with your GitHub or Google account, and even set up two-factor authentication for extra security
-- Create as many resumes as you like under a single account, optimising each resume for every job application based on its description for a higher ATS score
-- **Bring your own OpenAI API key** and unlock features such as improving your writing, fixing spelling and grammar or changing the tone of your text in one-click
-- Translate your resume into any language using ChatGPT and import it back for easier editing
-- Create single page resumes or a resume that spans multiple pages easily
-- Customize the colours and layouts to add a personal touch to your resume
-- Customise your page layout as you like just by dragging-and-dropping sections
-- Create custom sections that are specific to your industry if the existing ones don't fit
-- Jot down personal notes specific to your resume that's only visible to you
-- Lock a resume to prevent making any further edits (useful for master templates)
-- **Dozens of templates** to choose from, ranging from professional to modern
-- Design your resume using the standardised EuroPass design template
-- Supports printing resumes in A4 or Letter page formats
-- Design your resume with any font that's available on [Google Fonts](https://fonts.google.com/)
-- **Share a personalised link of your resume** to companies or recruiters for them to get the latest updates
-- You can track the number of views or downloads your public resume has received
-- Built with state-of-the-art (at the moment) and dependable technologies that's battle tested and peer reviewed by the open-source community on GitHub
-- **MIT License**, so do what you like with the code as long as you credit the original author
-- And yes, there’s a dark mode too 🌓
+## Project Structure
 
-## Built With
+```text
+ReactiveResume-Open_Source_Reference/
+│
+├── apps/                 # Frontend and backend applications
+├── libs/                 # Shared libraries and utilities
+├── tools/                # Development and database tools
+├── .github/              # GitHub configurations
+├── .env.example          # Environment variable template
+├── compose.yml           # Docker deployment configuration
+├── compose.dev.yml       # Development infrastructure
+├── Dockerfile            # Container build configuration
+├── package.json          # Dependencies and scripts
+├── pnpm-lock.yaml        # Dependency lock file
+├── nx.json               # Monorepo configuration
+├── LICENSE.md            # Original MIT License
+└── README.md             # Project documentation
+```
 
-- React (Vite), for the frontend
-- NestJS, for the backend
-- Postgres (primary database)
-- Prisma ORM, which frees you to switch to any other relational database with a few minor changes in the code
-- Minio (for object storage: to store avatars, resume PDFs and previews)
-- Browserless (for headless chrome, to print PDFs and generate previews)
-- SMTP Server (to send password recovery emails)
-- GitHub/Google OAuth (for quickly authenticating users)
-- LinguiJS and Crowdin (for translation management and localization)
+## Application Workflow
 
-## Star History
+1. Create an account or sign in.
+2. Create a new resume.
+3. Enter personal, educational, and professional information.
+4. Select a suitable resume template.
+5. Customize the design and layout.
+6. Preview changes in real time.
+7. Export the resume as a PDF or share its public URL.
 
-<a href="https://star-history.com/#AmruthPillai/Reactive-Resume&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=AmruthPillai/Reactive-Resume&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=AmruthPillai/Reactive-Resume&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=AmruthPillai/Reactive-Resume&type=Date" />
-  </picture>
-</a>
+## Local Installation
+
+### Prerequisites
+
+Make sure the following tools are installed:
+
+- Git
+- Node.js 22.13.1 or above
+- pnpm
+- Docker
+- Docker Compose
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/shaikfayaz999/ReactiveResume-Open_Source_Reference.git
+```
+
+```bash
+cd ReactiveResume-Open_Source_Reference
+```
+
+### Step 2: Install Dependencies
+
+```bash
+pnpm install
+```
+
+### Step 3: Configure Environment Variables
+
+Create a `.env` file using the provided `.env.example` file.
+
+Linux or macOS:
+
+```bash
+cp .env.example .env
+```
+
+Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Configure the required database, authentication, storage, and browser service settings.
+
+### Step 4: Start Development Services
+
+```bash
+docker compose -f compose.dev.yml --env-file .env up -d
+```
+
+### Step 5: Initialize the Database
+
+```bash
+pnpm prisma:generate
+pnpm prisma:migrate:dev
+```
+
+### Step 6: Start the Application
+
+```bash
+pnpm dev
+```
+
+Default development endpoints:
+
+- Frontend: http://localhost:5173
+- Backend: http://localhost:3000
+- Health Check: http://localhost:3000/api/health
+
+## Docker Deployment
+
+The included Docker Compose configuration can also be used to run the upstream published application image.
+
+```bash
+docker compose up -d
+```
+
+Access the application at:
+
+```text
+http://localhost:3000
+```
+
+Review all environment variables and replace default credentials before exposing the application publicly.
+
+## Available Commands
+
+| Command | Description |
+|---|---|
+| `pnpm dev` | Start the development environment |
+| `pnpm build` | Build the application |
+| `pnpm test` | Execute tests |
+| `pnpm lint` | Run code linting |
+| `pnpm format` | Check code formatting |
+| `pnpm prisma:generate` | Generate the Prisma client |
+| `pnpm prisma:migrate` | Apply database migrations |
+
+## Learning Objectives
+
+This repository serves as a technical reference for understanding:
+
+- Full-stack application architecture.
+- React and TypeScript development.
+- REST API design using NestJS.
+- Relational database integration.
+- Authentication and session management.
+- Object storage and document generation.
+- Monorepo project organization.
+- Containerized application deployment.
+- Open-source software development practices.
+
+## Security and Privacy
+
+The upstream application includes authentication, optional two-factor authentication, and self-hosting capabilities.
+
+For secure deployment:
+
+- Protect environment variables and API keys.
+- Use strong authentication secrets.
+- Replace default database and storage credentials.
+- Configure HTTPS before public deployment.
+- Keep dependencies and container images updated.
+
+## Repository Maintainer
+
+**Shaik Fayaz**
+
+Computer Science and Engineering (IDP)  
+Jawaharlal Nehru Technological University Hyderabad (JNTUH)
+
+- GitHub: [@shaikfayaz999](https://github.com/shaikfayaz999)
+
+## Acknowledgements
+
+Reactive Resume was originally created by **Amruth Pillai** and developed with contributions from the open-source community.
+
+- Original Author: [Amruth Pillai](https://github.com/AmruthPillai)
+- Original Project: [Reactive Resume](https://github.com/AmruthPillai/Reactive-Resume)
+
+This repository is maintained for educational and technical reference purposes. Full credit belongs to the original author and contributors.
 
 ## License
 
-Reactive Resume is packaged and distributed using the [MIT License](/LICENSE.md) which allows for commercial use, distribution, modification and private use provided that all copies of the software contain the same license and copyright.
+This project retains the original [MIT License](LICENSE.md).
 
-_By the community, for the community._  
-A passion project by [Amruth Pillai](https://www.amruthpillai.com/)
+Copyright © 2023 Amruth Pillai.
 
-<p>
-  <a href="https://www.digitalocean.com/?utm_medium=opensource&utm_source=Reactive-Resume">
-    <img src="https://opensource.nyc3.cdn.digitaloceanspaces.com/attribution/assets/PoweredByDO/DO_Powered_by_Badge_blue.svg" width="200px">
-  </a>
-</p>
+---
+
+If you find the original project useful, consider supporting its open-source community.
