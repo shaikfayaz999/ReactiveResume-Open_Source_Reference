@@ -42,22 +42,22 @@ This repository is maintained as an open-source learning and technical reference
 
 ## Technology Stack
 
-| Component | Technology |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| UI Styling | Tailwind CSS, Radix UI |
-| Backend | NestJS, Node.js |
-| Database | PostgreSQL |
-| Object Relational Mapping | Prisma |
-| State Management | Zustand |
-| Data Fetching | TanStack Query |
-| Authentication | JWT, Passport.js, OAuth |
-| File Storage | MinIO |
-| PDF Generation | Puppeteer, Browserless Chromium |
-| Internationalization | LinguiJS, Crowdin |
-| Testing | Vitest, Jest |
-| Build System | Nx Monorepo |
-| Containerization | Docker, Docker Compose |
+| Component                 | Technology                      |
+| ------------------------- | ------------------------------- |
+| Frontend                  | React, TypeScript, Vite         |
+| UI Styling                | Tailwind CSS, Radix UI          |
+| Backend                   | NestJS, Node.js                 |
+| Database                  | PostgreSQL                      |
+| Object Relational Mapping | Prisma                          |
+| State Management          | Zustand                         |
+| Data Fetching             | TanStack Query                  |
+| Authentication            | JWT, Passport.js, OAuth         |
+| File Storage              | MinIO                           |
+| PDF Generation            | Puppeteer, Browserless Chromium |
+| Internationalization      | LinguiJS, Crowdin               |
+| Testing                   | Vitest, Jest                    |
+| Build System              | Nx Monorepo                     |
+| Containerization          | Docker, Docker Compose          |
 
 ## System Architecture
 
@@ -194,15 +194,15 @@ Review all environment variables and replace default credentials before exposing
 
 ## Available Commands
 
-| Command | Description |
-|---|---|
-| `pnpm dev` | Start the development environment |
-| `pnpm build` | Build the application |
-| `pnpm test` | Execute tests |
-| `pnpm lint` | Run code linting |
-| `pnpm format` | Check code formatting |
-| `pnpm prisma:generate` | Generate the Prisma client |
-| `pnpm prisma:migrate` | Apply database migrations |
+| Command                | Description                       |
+| ---------------------- | --------------------------------- |
+| `pnpm dev`             | Start the development environment |
+| `pnpm build`           | Build the application             |
+| `pnpm test`            | Execute tests                     |
+| `pnpm lint`            | Run code linting                  |
+| `pnpm format`          | Check code formatting             |
+| `pnpm prisma:generate` | Generate the Prisma client        |
+| `pnpm prisma:migrate`  | Apply database migrations         |
 
 ## Learning Objectives
 
