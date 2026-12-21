@@ -2,6 +2,7 @@
   "name": "@reactive-resume/source",
   "description": "A free and open-source resume builder that simplifies the process of creating, updating, and sharing your resume.",
   "version": "4.4.4",
+  "packageManager": "pnpm@9.15.9",
   "license": "MIT",
   "private": true,
   "author": {
